@@ -1,0 +1,34 @@
+body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  color: #222;
+  background: #fafafa;
+}
+.jspsych-content { max-width: 760px; font-size: 17px; line-height: 1.7; }
+.box { word-break: keep-all; max-width: 640px; margin: 0 auto; }
+.box h3, .consent h3 { margin: 18px 0 6px; font-size: 18px; }
+.consent { word-break: keep-all; text-align: left; max-width: 680px; margin: 0 auto; font-size: 15.5px; }
+.consent p, .consent li { margin: 4px 0; }
+.consent ol { padding-left: 22px; margin: 4px 0; }
+.ask { font-weight: 700; margin-top: 18px; }
+ul.left { text-align: left; padding-left: 22px; }
+ul.left li { margin: 8px 0; }
+.hint { color: #666; font-size: 15px; }
+.warn { color: #b3261e; font-weight: 600; }
+.preamble { font-weight: 600; }
+
+/* 지문 */
+.passage { text-align: left; max-width: 700px; margin: 0 auto 8px; font-size: 18px; line-height: 1.9; word-break: keep-all; }
+.passage-title { font-weight: 700; font-size: 20px; margin-bottom: 12px; text-align: center; }
+.passage p { margin: 0 0 14px; text-indent: 0.6em; }
+
+/* 객관식 문항 */
+.jspsych-survey-multi-choice-question { text-align: left; margin: 22px auto; max-width: 700px; }
+.jspsych-survey-multi-choice-text { font-weight: 600; margin-bottom: 6px; }
+.jspsych-survey-multi-choice-option { margin: 4px 0 4px 6px; }
+.jspsych-survey-multi-choice-option label { cursor: pointer; }
+
+.jspsych-btn { font-size: 16px; padding: 9px 18px; margin: 6px; }
+.jspsych-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.record { margin: 16px 0; padding: 12px 14px; background: #eef3f9; border-left: 4px solid #5b7fa8; }
+.testbox { margin-top: 18px; padding: 12px; background: #fff7e0; border: 1px dashed #c9a227; font-size: 14px; text-align: left; }
