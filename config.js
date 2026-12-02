@@ -7,7 +7,7 @@ window.CONFIG = {
   COURSE_LABEL: "실험심리입문 및 실험 기말 과제",
   DATAPIPE_EXPERIMENT_ID: "ZYkUdsWf24IP",
 
-  VERSION: "1.0.1",
+  VERSION: "1.0.2",
   ESTIMATED_MINUTES: "6~7",
   READING_MAX_MS: 180000, // 글 하나당 최대 읽기 시간(3분), 넘으면 자동으로 문제로 넘어감
   READING_MIN_MS: 3000, // '다 읽었습니다' 버튼이 켜지기까지의 시간(실수로 넘기는 것 방지)
